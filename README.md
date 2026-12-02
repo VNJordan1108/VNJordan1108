@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @VNJordan1108
 - 👀 I’m interested in Something idk
 - 🌱 I’m currently learning Python, Pascal, C++, A litte of C#, and PHP Laravel too
-- I'm a VNU.HCM - High School for the Gifted student.
-- Contact me on student222214@ptnk.edu.vn
+- I'm a VNU.HCM - High School for the Gifted alumnus, University of Melbourne undergraduate student.
+- Contact me via jordancao@student.unimelb.edu.au
